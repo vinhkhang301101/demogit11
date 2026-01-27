@@ -1,2 +1,1 @@
-- Upload file lên git (push code): git status (giúp compare xem source có thay đổi gì vs ban đầu ko)
-- git add: tạo 1 điểm save và đưa code lên save (hàng đợi)
+MayA đã thực hiện xong chức năng login
