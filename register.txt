@@ -1,0 +1,2 @@
+Hoan thanh tinh nang register
+May B da fixbug register
